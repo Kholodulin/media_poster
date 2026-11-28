@@ -1,0 +1,33 @@
+# Настройки clip-poster. При первом запуске копируется в settings.toml — правьте settings.toml.
+
+# Часовой пояс слотов (Europe/Moscow, Asia/Tbilisi, Europe/Kiev …)
+tz = "Europe/Moscow"
+
+# Куда выкладывать: tiktok, shorts (YouTube), reels (Instagram)
+enabled = ["tiktok", "shorts"]
+
+# Загружать на площадку не раньше, чем за столько суток до выхода
+ahead_days = 3
+
+# Прокси для всех площадок (YouTube, Instagram и окно Chrome для TikTok). Пусто — без прокси.
+# Примеры: "http://127.0.0.1:8080", "socks5://127.0.0.1:1080"
+proxy = ""
+
+# Время выхода по площадкам. Минуты кратны 5 (так требует TikTok).
+# Сколько слотов в сутки — столько роликов в сутки и загружается.
+[slots]
+tiktok = ["10:00", "15:00", "20:00"]
+shorts = ["10:00", "15:00", "20:00"]
+reels  = ["10:00", "15:00", "20:00"]
+
+# Комментарий под каждым вышедшим роликом, если у ролика нет своего (--comment). Пусто — без комментария.
+[comment]
+shorts = ""
+tiktok = ""
+reels  = ""
+
+[tiktok]
+# Путь к Chrome, если он стоит не там, где обычно
+# chrome = "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+# Порт отладки окна Chrome (поменять, если занят)
+port = 9226

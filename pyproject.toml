@@ -1,0 +1,20 @@
+[project]
+name = "clip-poster"
+version = "0.1.0"
+description = "Выкладка роликов по расписанию в TikTok, YouTube Shorts и Instagram Reels со своих аккаунтов"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "playwright>=1.45",
+    "tzdata; sys_platform == 'win32'",
+]
+
+[project.scripts]
+clip-poster = "clipposter.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["clipposter"]

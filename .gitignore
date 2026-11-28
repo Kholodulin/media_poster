@@ -1,0 +1,6 @@
+.venv/
+data/
+settings.toml
+__pycache__/
+uv.lock
+сообщение-в-чат.txt

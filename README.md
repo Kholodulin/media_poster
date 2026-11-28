@@ -13,6 +13,9 @@
 
 Нужны **Google Chrome** (для TikTok) и интернет.
 
+Скачать: на https://github.com/Kholodulin/media_poster зелёная кнопка **Code → Download ZIP**, распаковать
+(или `git clone https://github.com/Kholodulin/media_poster.git`).
+
 - **Mac** — двойной щелчок по `install-mac.command` (если macOS ругается: правый щелчок → Открыть).
 - **Windows** — двойной щелчок по `install-windows.bat`.
 
